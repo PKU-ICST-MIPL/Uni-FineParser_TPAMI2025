@@ -1,0 +1,56 @@
+# basic
+bs_train : 2
+bs_test : 4
+workers : 6
+test_workers : 4
+max_epoch : 400
+update_iter : 2
+
+# model
+pretrained_i3d_weight : 'models/model_rgb.pth'
+
+# dataset
+data_root : 'path2finediving_data'
+label_path : 'Annotations/fine-grained_annotation_aqa.pkl'
+train_split : 'Annotations/train_split.pkl'
+test_split : 'Annotations/test_split.pkl'
+mask_root: 'path2mask_data'
+
+# optimizer
+optimizer: 'Adam'
+weight_decay : 0
+base_lr : 0.001
+lr_factor : 0.1
+
+# others
+seed : 0
+frame_length : 103
+voter_number : 10
+print_freq : 40
+log_freq: 10
+fix_size : 5
+step_num : 3
+prob_tas_threshold : 1.0
+random_choosing : False
+action_number_choosing: True
+DD_choosing: False
+
+resume: False
+test: False
+
+fix_bn : True
+d_model : 256
+
+wandb : False
+num_cluster : 0
+
+# scheduler
+cycle_epoch : 80
+warmup_epochs : 5
+cycle_limit: 5
+warmup_epochs : 5
+
+# logging
+score_key : 'final_score'
+suffix : 'xxx'
+
